@@ -6,7 +6,7 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 
 - **Open Source** — upstream project ships under a recognized open-source license.
 - **Free Version** — at least one no-cost build is available (may be a demo or feature-limited).
-- **Installs In-App** — Caracal can install it directly. `No` means the catalog opens the developer's website so you can download it yourself.
+- **Install Mode** — `Direct` means Caracal can download and install the catalog item. `Assisted` means Caracal opens the developer's site and may provide helper scripts for installing an upstream-supplied download.
 - **Formats** — plugin targets installed (CLAP / VST2 / VST3 / LV2). Empty for standalone-only apps.
 - **License** — SPDX-style identifier when known.
 - **Version** — pinned upstream version, when the index pins one.
@@ -15,195 +15,195 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 
 ### Commercial DAWs
 
-| Name | Vendor | Open Source | Free Version | Installs In-App | Formats | License | Version | Site |
-|------|--------|-------------|--------------|-----------------|---------|---------|---------|------|
-| Mixbus | Solid State Logic | No | No | Yes | — | — | 11.3.0 | [link](https://www.solidstatelogic.com/products/harrison-mixbus) |
-| REAPER | Cockos | No | No | Yes | — | — | 765 | [link](https://www.reaper.fm/) |
-| Renoise | Renoise | No | No | Yes | — | — | 3.5.4 | [link](https://files.renoise.com/) |
-| Bitwig Studio | Bitwig | No | No | Yes | — | — | — | [link](https://www.bitwig.com/) |
+| Name | Vendor | Open Source | Free Version | Install Mode | Formats | License | Version | Site |
+|------|--------|-------------|--------------|--------------|---------|---------|---------|------|
+| Mixbus | Solid State Logic | No | No | Assisted | — | — | 11.3.0 | [link](https://www.solidstatelogic.com/products/harrison-mixbus) |
+| REAPER | Cockos | No | No | Assisted | — | — | 765 | [link](https://www.reaper.fm/) |
+| Renoise | Renoise | No | No | Assisted | — | — | 3.5.4 | [link](https://files.renoise.com/) |
+| Bitwig Studio | Bitwig | No | No | Assisted | — | — | — | [link](https://www.bitwig.com/) |
 
 ### Open & Free DAWs
 
-| Name | Vendor | Open Source | Free Version | Installs In-App | Formats | License | Version | Site |
-|------|--------|-------------|--------------|-----------------|---------|---------|---------|------|
-| Helio | Helio | Yes | Yes | Yes | — | — | 3.17 | [link](https://helio.fm/) |
-| Shoopdaloop | Sander Vocke | Yes | Yes | Yes | — | — | 0.2.0 | [link](https://github.com/SanderVocke/shoopdaloop) |
-| Stargate | Stargate | Yes | Yes | Yes | — | — | 24.02.2 | [link](https://github.com/stargatedaw/stargate) |
-| Zrythm | Zrythm | Yes | Yes | Yes | — | — | 1.0.0 | [link](https://www.zrythm.org/) |
+| Name | Vendor | Open Source | Free Version | Install Mode | Formats | License | Version | Site |
+|------|--------|-------------|--------------|--------------|---------|---------|---------|------|
+| Helio | Helio | Yes | Yes | Direct | — | — | 3.17 | [link](https://helio.fm/) |
+| Shoopdaloop | Sander Vocke | Yes | Yes | Direct | — | — | 0.2.0 | [link](https://github.com/SanderVocke/shoopdaloop) |
+| Stargate | Stargate | Yes | Yes | Direct | — | — | 24.02.2 | [link](https://github.com/stargatedaw/stargate) |
+| Zrythm | Zrythm | Yes | Yes | Direct | — | — | 1.0.0 | [link](https://www.zrythm.org/) |
 
 ## Virtual Instruments
 
 ### Open Synths
 
-| Name | Vendor | Open Source | Free Version | Installs In-App | Formats | License | Version | Site |
-|------|--------|-------------|--------------|-----------------|---------|---------|---------|------|
-| SunVox | Warmplace | No | Yes | Yes | — | — | 2.1.4d | [link](https://warmplace.ru/) |
-| Virtual ANS | Warmplace | No | Yes | Yes | — | — | 3.0.4 | [link](https://warmplace.ru/) |
-| Cardinal | DISTRHO | Yes | Yes | Yes | — | [GPL-3.0](https://github.com/DISTRHO/Cardinal/blob/main/LICENSE) | 26.02 | [link](https://distrho.sourceforge.io/) |
-| VCV Rack 2 | VCV | Yes | Yes | Yes | — | — | 2.6.6 | [link](https://vcvrack.com/) |
-| Surge XT | Surge Synth Team | Yes | Yes | Yes | — | [GPL-3.0](https://github.com/surge-synthesizer/surge/blob/main/LICENSE) | 1.3.4 | [link](https://surge-synthesizer.github.io/) |
-| Wavetable | FigBug | Yes | Yes | Yes | VST2, VST3, LV2 | [BSD](https://github.com/FigBug/Wavetable/blob/main/LICENSE) | — | [link](https://socalabs.com/) |
-| OB-Xf | Surge Synth Team | Yes | Yes | Yes | VST3, LV2 | [GPL-3.0](https://github.com/surge-synthesizer/OB-Xf/blob/main/LICENSE) | 1.0.3 | [link](https://surge-synthesizer.github.io/) |
-| Odin2 | TheWaveWarden | Yes | Yes | Yes | CLAP, VST3 | [GPL-3.0](https://github.com/TheWaveWarden/odin2/blob/main/LICENSE) | 2.4.1 | [link](https://thewavewarden.com/pages/odin-2) |
-| TAL-Noisemaker | TAL Software | Yes | Yes | Yes | CLAP, VST2, VST3, LV2 | [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html) | — | [link](https://tal-software.com/) |
-| Dexed | DISTRHO Ports | Yes | Yes | Yes | LV2 | [GPL-3.0](https://github.com/asb2m10/dexed/blob/master/LICENSE) | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
-| JuceOPL | DISTRHO Ports | Yes | Yes | Yes | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
-| OBXD | DISTRHO Ports | Yes | Yes | Yes | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
-| Vex | DISTRHO Ports | Yes | Yes | Yes | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
-| Wolpertinger | DISTRHO Ports | Yes | Yes | Yes | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
-| RipplerX | tiagolr | Yes | Yes | Yes | VST3, LV2 | [GPL-3.0](https://github.com/tiagolr/ripplerx/blob/master/LICENSE) | 1.5.18 | [link](https://github.com/tiagolr/ripplerx) |
-| Yoshimi | Yoshimi | Yes | Yes | Yes | — | [GPL-3.0](https://github.com/Yoshimi/yoshimi/blob/master/COPYING) | 2.3.6.1 | [link](https://yoshimi.sourceforge.io/) |
-| Ensoniq SD 1 | sojusrecords | Yes | Yes | Yes | VST3 | [GPL-3.0](https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/blob/main/LICENSE) | 0.9.9 | [link](https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/) |
-| KR106 | kayrockscreenprinting | Yes | Yes | Yes | VST3, LV2 | [GPL-3.0](https://github.com/kayrockscreenprinting/ultramaster_kr106/blob/main/LICENSE) | — | [link](https://kayrock.org/kr106/) |
-| TB4006 | Robot Planet | No | Yes | Yes | VST3 | — | — | [link](https://www.robotplanet.dk/) |
-| Suboctb | yimrakhee | Yes | Yes | Yes | CLAP, VST3 | [GPL-3.0](https://codeberg.org/yimrakhee/suboctb/src/branch/main/LICENSE) | 0.2.0 | [link](https://codeberg.org/yimrakhee/suboctb/) |
-| Floe | floe audio | Yes | Yes | Yes | VST3 | [GPL-3.0](https://github.com/floe-audio/Floe/blob/main/LICENSES/GPL-3.0-or-later.txt) | 1.1.2 | [link](https://github.com/floe-audio/Floe/) |
-| Floe | floe audio | Yes | Yes | Yes | CLAP | [GPL-3.0](https://github.com/floe-audio/Floe/blob/main/LICENSES/GPL-3.0-or-later.txt) | 1.1.2 | [link](https://github.com/floe-audio/Floe/) |
+| Name | Vendor | Open Source | Free Version | Install Mode | Formats | License | Version | Site |
+|------|--------|-------------|--------------|--------------|---------|---------|---------|------|
+| SunVox | Warmplace | No | Yes | Assisted | — | — | 2.1.4d | [link](https://warmplace.ru/) |
+| Virtual ANS | Warmplace | No | Yes | Assisted | — | — | 3.0.4 | [link](https://warmplace.ru/) |
+| Cardinal | DISTRHO | Yes | Yes | Direct | — | [GPL-3.0](https://github.com/DISTRHO/Cardinal/blob/main/LICENSE) | 26.02 | [link](https://distrho.sourceforge.io/) |
+| VCV Rack 2 | VCV | Yes | Yes | Direct | — | — | 2.6.6 | [link](https://vcvrack.com/) |
+| Surge XT | Surge Synth Team | Yes | Yes | Direct | — | [GPL-3.0](https://github.com/surge-synthesizer/surge/blob/main/LICENSE) | 1.3.4 | [link](https://surge-synthesizer.github.io/) |
+| Wavetable | FigBug | Yes | Yes | Direct | VST2, VST3, LV2 | [BSD](https://github.com/FigBug/Wavetable/blob/main/LICENSE) | — | [link](https://socalabs.com/) |
+| OB-Xf | Surge Synth Team | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/surge-synthesizer/OB-Xf/blob/main/LICENSE) | 1.0.3 | [link](https://surge-synthesizer.github.io/) |
+| Odin2 | TheWaveWarden | Yes | Yes | Direct | CLAP, VST3 | [GPL-3.0](https://github.com/TheWaveWarden/odin2/blob/main/LICENSE) | 2.4.1 | [link](https://thewavewarden.com/pages/odin-2) |
+| TAL-Noisemaker | TAL Software | Yes | Yes | Direct | CLAP, VST2, VST3, LV2 | [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html) | — | [link](https://tal-software.com/) |
+| Dexed | DISTRHO Ports | Yes | Yes | Direct | LV2 | [GPL-3.0](https://github.com/asb2m10/dexed/blob/master/LICENSE) | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
+| JuceOPL | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
+| OBXD | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
+| Vex | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
+| Wolpertinger | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
+| RipplerX | tiagolr | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/tiagolr/ripplerx/blob/master/LICENSE) | 1.5.18 | [link](https://github.com/tiagolr/ripplerx) |
+| Yoshimi | Yoshimi | Yes | Yes | Direct | — | [GPL-3.0](https://github.com/Yoshimi/yoshimi/blob/master/COPYING) | 2.3.6.1 | [link](https://yoshimi.sourceforge.io/) |
+| Ensoniq SD 1 | sojusrecords | Yes | Yes | Direct | VST3 | [GPL-3.0](https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/blob/main/LICENSE) | 0.9.9 | [link](https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/) |
+| KR106 | kayrockscreenprinting | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/kayrockscreenprinting/ultramaster_kr106/blob/main/LICENSE) | — | [link](https://kayrock.org/kr106/) |
+| TB4006 | Robot Planet | No | Yes | Assisted | VST3 | — | — | [link](https://www.robotplanet.dk/) |
+| Suboctb | yimrakhee | Yes | Yes | Direct | CLAP, VST3 | [GPL-3.0](https://codeberg.org/yimrakhee/suboctb/src/branch/main/LICENSE) | 0.2.0 | [link](https://codeberg.org/yimrakhee/suboctb/) |
+| Floe | floe audio | Yes | Yes | Direct | VST3 | [GPL-3.0](https://github.com/floe-audio/Floe/blob/main/LICENSES/GPL-3.0-or-later.txt) | 1.1.2 | [link](https://github.com/floe-audio/Floe/) |
+| Floe | floe audio | Yes | Yes | Direct | CLAP | [GPL-3.0](https://github.com/floe-audio/Floe/blob/main/LICENSES/GPL-3.0-or-later.txt) | 1.1.2 | [link](https://github.com/floe-audio/Floe/) |
 
 ### Commercial Instruments
 
-| Name | Vendor | Open Source | Free Version | Installs In-App | Formats | License | Version | Site |
-|------|--------|-------------|--------------|-----------------|---------|---------|---------|------|
-| TAL-J-8X | TAL Software | No | No | Yes | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
-| TAL-Pha | TAL Software | No | No | Yes | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
-| TAL-J-8 | TAL Software | No | No | Yes | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
-| TAL-U-No-LX-V2 | TAL Software | No | No | Yes | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
-| TAL-BassLine-101 | TAL Software | No | No | Yes | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
-| TAL-Mod | TAL Software | No | No | Yes | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
+| Name | Vendor | Open Source | Free Version | Install Mode | Formats | License | Version | Site |
+|------|--------|-------------|--------------|--------------|---------|---------|---------|------|
+| TAL-J-8X | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
+| TAL-Pha | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
+| TAL-J-8 | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
+| TAL-U-No-LX-V2 | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
+| TAL-BassLine-101 | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
+| TAL-Mod | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
 
 ### Samplers & Players
 
-| Name | Vendor | Open Source | Free Version | Installs In-App | Formats | License | Version | Site |
-|------|--------|-------------|--------------|-----------------|---------|---------|---------|------|
-| Loopino | brummer10 | Yes | Yes | Yes | — | [BSD](https://github.com/brummer10/Loopino/blob/main/LICENSE) | — | [link](https://github.com/brummer10/Loopino) |
-| Decent Sampler | Decent Samples | No | Yes | Yes | — | — | 1.18.1 | [link](https://cdn.decentsamples.com/) |
-| LooperPedal | rbmannchued | Yes | Yes | Yes | LV2 | [GPL-3.0](https://github.com/rbmannchued/LooperPedal/blob/main/LICENSE) | 0.1.0 | [link](https://github.com/rbmannchued/LooperPedal/) |
-| TAL-Sampler | TAL Software | No | No | Yes | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
+| Name | Vendor | Open Source | Free Version | Install Mode | Formats | License | Version | Site |
+|------|--------|-------------|--------------|--------------|---------|---------|---------|------|
+| Loopino | brummer10 | Yes | Yes | Direct | — | [BSD](https://github.com/brummer10/Loopino/blob/main/LICENSE) | — | [link](https://github.com/brummer10/Loopino) |
+| Decent Sampler | Decent Samples | No | Yes | Assisted | — | — | 1.18.1 | [link](https://cdn.decentsamples.com/) |
+| LooperPedal | rbmannchued | Yes | Yes | Direct | LV2 | [GPL-3.0](https://github.com/rbmannchued/LooperPedal/blob/main/LICENSE) | 0.1.0 | [link](https://github.com/rbmannchued/LooperPedal/) |
+| TAL-Sampler | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
 
 ### rncbc Instruments
 
-| Name | Vendor | Open Source | Free Version | Installs In-App | Formats | License | Version | Site |
-|------|--------|-------------|--------------|-----------------|---------|---------|---------|------|
-| Synthv1 | rncbc | Yes | Yes | Yes | — | [GPL-2.0](https://github.com/rncbc/synthv1/blob/main/LICENSE) | — | [link](https://github.com/rncbc/synthv1/) |
-| Samplv1 | rncbc | Yes | Yes | Yes | — | [GPL-2.0](https://github.com/rncbc/samplv1/blob/main/LICENSE) | — | [link](https://github.com/rncbc/samplv1/) |
-| Padhv1 | rncbc | Yes | Yes | Yes | — | [GPL-2.0](https://github.com/rncbc/padthv1/blob/main/LICENSE) | — | [link](https://github.com/rncbc/padthv1/) |
+| Name | Vendor | Open Source | Free Version | Install Mode | Formats | License | Version | Site |
+|------|--------|-------------|--------------|--------------|---------|---------|---------|------|
+| Synthv1 | rncbc | Yes | Yes | Direct | — | [GPL-2.0](https://github.com/rncbc/synthv1/blob/main/LICENSE) | — | [link](https://github.com/rncbc/synthv1/) |
+| Samplv1 | rncbc | Yes | Yes | Direct | — | [GPL-2.0](https://github.com/rncbc/samplv1/blob/main/LICENSE) | — | [link](https://github.com/rncbc/samplv1/) |
+| Padhv1 | rncbc | Yes | Yes | Direct | — | [GPL-2.0](https://github.com/rncbc/padthv1/blob/main/LICENSE) | — | [link](https://github.com/rncbc/padthv1/) |
 
 ### Drums & Percussion
 
-| Name | Vendor | Open Source | Free Version | Installs In-App | Formats | License | Version | Site |
-|------|--------|-------------|--------------|-----------------|---------|---------|---------|------|
-| jDrummer | jmantra | Yes | Yes | Yes | VST3 | [GPL-3.0](https://github.com/jmantra/jdrummer/blob/main/LICENSE) | — | [link](https://github.com/jmantra/jdrummer/) |
-| Drumkv1 | rncbc | Yes | Yes | Yes | — | [GPL-2.0](https://github.com/rncbc/drumkv1/blob/main/LICENSE) | — | [link](https://github.com/rncbc/drumkv1/) |
-| Drum Locker | Audio Assault | No | Yes | Yes | VST3, LV2 | — | — | [link](https://audioassault.mx/) |
-| AVL Drumkits | x42 | Yes | Yes | Yes | LV2 | — | 0.7.4 | [link](https://x42-plugins.com/x42/x42-avldrums) |
-| TAL-Drum | TAL Software | No | No | Yes | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
-| Drumlabooh | Petr Semiletov | Yes | Yes | Yes | LV2, VST3 | — | 12.2.0 | [link](https://github.com/psemiletov/drumlabooh) |
-| Drum Groove Pro | InToEtherion | Yes | Yes | Yes | VST3 | [GPL-3.0](https://github.com/InToEtherion/DrumGroovePro/blob/main/LICENSE) | 01.0.0 | [link](https://github.com/InToEtherion/DrumGroovePro/) |
-| Black Widow Drums | odoare | Yes | Yes | Yes | VST3 | [LGPL-3.0](https://github.com/odoare/FxmeSampler/blob/main/LICENSE) | 0.1 | [link](https://fx-mechanics.com/) |
+| Name | Vendor | Open Source | Free Version | Install Mode | Formats | License | Version | Site |
+|------|--------|-------------|--------------|--------------|---------|---------|---------|------|
+| jDrummer | jmantra | Yes | Yes | Direct | VST3 | [GPL-3.0](https://github.com/jmantra/jdrummer/blob/main/LICENSE) | — | [link](https://github.com/jmantra/jdrummer/) |
+| Drumkv1 | rncbc | Yes | Yes | Direct | — | [GPL-2.0](https://github.com/rncbc/drumkv1/blob/main/LICENSE) | — | [link](https://github.com/rncbc/drumkv1/) |
+| Drum Locker | Audio Assault | No | Yes | Assisted | VST3, LV2 | — | — | [link](https://audioassault.mx/) |
+| AVL Drumkits | x42 | Yes | Yes | Direct | LV2 | — | 0.7.4 | [link](https://x42-plugins.com/x42/x42-avldrums) |
+| TAL-Drum | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
+| Drumlabooh | Petr Semiletov | Yes | Yes | Direct | LV2, VST3 | — | 12.2.0 | [link](https://github.com/psemiletov/drumlabooh) |
+| Drum Groove Pro | InToEtherion | Yes | Yes | Direct | VST3 | [GPL-3.0](https://github.com/InToEtherion/DrumGroovePro/blob/main/LICENSE) | 01.0.0 | [link](https://github.com/InToEtherion/DrumGroovePro/) |
+| Black Widow Drums | odoare | Yes | Yes | Direct | VST3 | [LGPL-3.0](https://github.com/odoare/FxmeSampler/blob/main/LICENSE) | 0.1 | [link](https://fx-mechanics.com/) |
 
 ## Effects
 
 ### Amp & Guitar
 
-| Name | Vendor | Open Source | Free Version | Installs In-App | Formats | License | Version | Site |
-|------|--------|-------------|--------------|-----------------|---------|---------|---------|------|
-| Amp Locker | Audio Assault | No | Yes | Yes | VST3, LV2 | — | — | [link](https://audioassault.mx/) |
-| BYOD | Chowdhury DSP | Yes | Yes | Yes | CLAP, VST3, LV2 | [GPL-3.0](https://github.com/Chowdhury-DSP/BYOD/blob/main/LICENSE) | 1.3.0 | [link](https://chowdsp.com/) |
-| Neural Amp Modeler | Mike Oliphant | Yes | Yes | Yes | LV2 | [MIT](https://github.com/sdatkinson/NeuralAmpModelerPlugin/blob/main/LICENSE) | 0.1.9 | [link](https://www.neuralampmodeler.com/) |
-| AIDA-X | AidaDSP | Yes | Yes | Yes | CLAP, VST3, LV2 | [GPL-3.0](https://github.com/AidaDSP/AIDA-X/blob/main/LICENSE) | 1.1.0 | [link](https://aida-x.cc/) |
-| NeAmpMod The Tweed | danielwray | Yes | Yes | Yes | VST3 | [GPL-3.0](https://github.com/danielwray/neampmod-the-tweed/blob/main/LICENSE) | 2.0.1 | [link](https://github.com/danielwray/neampmod-the-tweed/) |
-| NeAmpMod The Tweed | danielwray | Yes | Yes | Yes | CLAP | [GPL-3.0](https://github.com/danielwray/neampmod-the-tweed/blob/main/LICENSE) | 2.0.1 | [link](https://github.com/danielwray/neampmod-the-tweed/) |
-| Chow Centaur | Chowdhury DSP | Yes | Yes | Yes | VST3, LV2 | [BSD](https://github.com/jatinchowdhury18/KlonCentaur/blob/master/LICENSE) | 1.4.0 | [link](https://github.com/jatinchowdhury18/KlonCentaur) |
-| Ratatouille | brummer10 | Yes | Yes | Yes | LV2 | [BSD](https://github.com/brummer10/Ratatouille.lv2/blob/main/LICENSE) | 0.9.11 | [link](https://github.com/brummer10/Ratatouille.lv2) |
-| TS-M1N3 | GuitarML | Yes | Yes | Yes | VST3, LV2 | [GPL-3.0](https://github.com/GuitarML/TS-M1N3/blob/main/LICENSE.txt) | 1.2.0 | [link](https://github.com/GuitarML/TS-M1N3) |
-| Chameleon | GuitarML | Yes | Yes | Yes | VST3, LV2 | [GPL-3.0](https://github.com/GuitarML/Chameleon/blob/main/LICENSE.txt) | 1.2.0 | [link](https://github.com/GuitarML/Chameleon) |
-| SmartAmp | GuitarML | Yes | Yes | Yes | VST3, LV2 | [Apache-2.0](https://github.com/GuitarML/SmartGuitarAmp/blob/main/LICENSE.txt) | 1.3 | [link](https://github.com/GuitarML/SmartGuitarAmp) |
-| SmartPedal | GuitarML | Yes | Yes | Yes | VST3, LV2 | [GPL-3.0](https://github.com/GuitarML/SmartGuitarPedal/blob/master/LICENSE.txt) | 1.5 | [link](https://github.com/GuitarML/SmartGuitarPedal) |
-| Proteus | GuitarML | Yes | Yes | Yes | VST3, LV2 | [GPL-3.0](https://github.com/GuitarML/Proteus/blob/main/LICENSE.txt) | 1.2 | [link](https://github.com/GuitarML/Proteus) |
-| EpochAmp | GuitarML | No | Yes | Yes | VST3, LV2 | — | 1.0 | [link](https://github.com/GuitarML/Releases) |
-| NeuralPi | GuitarML | Yes | Yes | Yes | VST3, LV2 | [GPL-3.0](https://github.com/GuitarML/NeuralPi/blob/main/LICENSE.txt) | 1.3.0 | [link](https://github.com/GuitarML/NeuralPi) |
-| The Prince | GuitarML | Yes | Yes | Yes | VST3, LV2 | [GPL-3.0](https://github.com/GuitarML/PrincePedal/blob/main/LICENSE.txt) | 1.0 | [link](https://github.com/GuitarML/PrincePedal) |
+| Name | Vendor | Open Source | Free Version | Install Mode | Formats | License | Version | Site |
+|------|--------|-------------|--------------|--------------|---------|---------|---------|------|
+| Amp Locker | Audio Assault | No | Yes | Assisted | VST3, LV2 | — | — | [link](https://audioassault.mx/) |
+| BYOD | Chowdhury DSP | Yes | Yes | Direct | CLAP, VST3, LV2 | [GPL-3.0](https://github.com/Chowdhury-DSP/BYOD/blob/main/LICENSE) | 1.3.0 | [link](https://chowdsp.com/) |
+| Neural Amp Modeler | Mike Oliphant | Yes | Yes | Direct | LV2 | [MIT](https://github.com/sdatkinson/NeuralAmpModelerPlugin/blob/main/LICENSE) | 0.1.9 | [link](https://www.neuralampmodeler.com/) |
+| AIDA-X | AidaDSP | Yes | Yes | Direct | CLAP, VST3, LV2 | [GPL-3.0](https://github.com/AidaDSP/AIDA-X/blob/main/LICENSE) | 1.1.0 | [link](https://aida-x.cc/) |
+| NeAmpMod The Tweed | danielwray | Yes | Yes | Direct | VST3 | [GPL-3.0](https://github.com/danielwray/neampmod-the-tweed/blob/main/LICENSE) | 2.0.1 | [link](https://github.com/danielwray/neampmod-the-tweed/) |
+| NeAmpMod The Tweed | danielwray | Yes | Yes | Direct | CLAP | [GPL-3.0](https://github.com/danielwray/neampmod-the-tweed/blob/main/LICENSE) | 2.0.1 | [link](https://github.com/danielwray/neampmod-the-tweed/) |
+| Chow Centaur | Chowdhury DSP | Yes | Yes | Direct | VST3, LV2 | [BSD](https://github.com/jatinchowdhury18/KlonCentaur/blob/master/LICENSE) | 1.4.0 | [link](https://github.com/jatinchowdhury18/KlonCentaur) |
+| Ratatouille | brummer10 | Yes | Yes | Direct | LV2 | [BSD](https://github.com/brummer10/Ratatouille.lv2/blob/main/LICENSE) | 0.9.11 | [link](https://github.com/brummer10/Ratatouille.lv2) |
+| TS-M1N3 | GuitarML | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/GuitarML/TS-M1N3/blob/main/LICENSE.txt) | 1.2.0 | [link](https://github.com/GuitarML/TS-M1N3) |
+| Chameleon | GuitarML | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/GuitarML/Chameleon/blob/main/LICENSE.txt) | 1.2.0 | [link](https://github.com/GuitarML/Chameleon) |
+| SmartAmp | GuitarML | Yes | Yes | Direct | VST3, LV2 | [Apache-2.0](https://github.com/GuitarML/SmartGuitarAmp/blob/main/LICENSE.txt) | 1.3 | [link](https://github.com/GuitarML/SmartGuitarAmp) |
+| SmartPedal | GuitarML | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/GuitarML/SmartGuitarPedal/blob/master/LICENSE.txt) | 1.5 | [link](https://github.com/GuitarML/SmartGuitarPedal) |
+| Proteus | GuitarML | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/GuitarML/Proteus/blob/main/LICENSE.txt) | 1.2 | [link](https://github.com/GuitarML/Proteus) |
+| EpochAmp | GuitarML | No | Yes | Assisted | VST3, LV2 | — | 1.0 | [link](https://github.com/GuitarML/Releases) |
+| NeuralPi | GuitarML | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/GuitarML/NeuralPi/blob/main/LICENSE.txt) | 1.3.0 | [link](https://github.com/GuitarML/NeuralPi) |
+| The Prince | GuitarML | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/GuitarML/PrincePedal/blob/main/LICENSE.txt) | 1.0 | [link](https://github.com/GuitarML/PrincePedal) |
 
 ### Mixing & Channel Strip
 
-| Name | Vendor | Open Source | Free Version | Installs In-App | Formats | License | Version | Site |
-|------|--------|-------------|--------------|-----------------|---------|---------|---------|------|
-| Mix Locker | Audio Assault | No | Yes | Yes | VST3, LV2 | — | — | [link](https://audioassault.mx/) |
-| ACMT Plugin Suite | ACMT | No | Yes | No | VST3 | — | — | [link](https://www.acmt.co.uk/products/download-acmt-essential/) |
-| The Trick | Mouse Plugins | No | Yes | Yes | VST3 | — | 1.0.0 | [link](https://mouseplugins.com/) |
-| Polarity | Polarity | No | Yes | Yes | CLAP, VST3 | — | — | [link](https://polarity.me/) |
-| NineStrip | blablack | Yes | Yes | Yes | VST3, LV2 | [AGPL-3.0](https://github.com/blablack/nine-strip/blob/main/LICENSE) | 0.1.1 | [link](https://github.com/blablack/nine-strip/) |
-| LUFS Meter | DISTRHO Ports | Yes | Yes | Yes | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
-| Luftikus | DISTRHO Ports | Yes | Yes | Yes | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
-| ZL Compressor | ZL Audio | Yes | Yes | Yes | VST3, LV2 | — | 0.5.0 | [link](https://github.com/ZL-Audio/ZLCompressor) |
-| ZL Equalizer 2 | ZL Audio | Yes | Yes | Yes | VST3, LV2 | — | 1.1.1 | [link](https://github.com/ZL-Audio/ZLEqualizer) |
-| 4K EQ | dusk audio | Yes | Yes | Yes | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 1.0.9 | [link](https://dusk-audio.github.io/) |
-| Multi Comp | dusk audio | Yes | Yes | Yes | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 1.2.9 | [link](https://dusk-audio.github.io/) |
-| Multi Q | dusk audio | Yes | Yes | Yes | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 0.10.4 | [link](https://dusk-audio.github.io/) |
-| TAL-EQ | TAL Software | No | No | Yes | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
+| Name | Vendor | Open Source | Free Version | Install Mode | Formats | License | Version | Site |
+|------|--------|-------------|--------------|--------------|---------|---------|---------|------|
+| Mix Locker | Audio Assault | No | Yes | Assisted | VST3, LV2 | — | — | [link](https://audioassault.mx/) |
+| ACMT Plugin Suite | ACMT | No | Yes | Assisted | VST3 | — | — | [link](https://www.acmt.co.uk/products/download-acmt-essential/) |
+| The Trick | Mouse Plugins | No | Yes | Assisted | VST3 | — | 1.0.0 | [link](https://mouseplugins.com/) |
+| Polarity | Polarity | No | Yes | Assisted | CLAP, VST3 | — | — | [link](https://polarity.me/) |
+| NineStrip | blablack | Yes | Yes | Direct | VST3, LV2 | [AGPL-3.0](https://github.com/blablack/nine-strip/blob/main/LICENSE) | 0.1.1 | [link](https://github.com/blablack/nine-strip/) |
+| LUFS Meter | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
+| Luftikus | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
+| ZL Compressor | ZL Audio | Yes | Yes | Direct | VST3, LV2 | — | 0.5.0 | [link](https://github.com/ZL-Audio/ZLCompressor) |
+| ZL Equalizer 2 | ZL Audio | Yes | Yes | Direct | VST3, LV2 | — | 1.1.1 | [link](https://github.com/ZL-Audio/ZLEqualizer) |
+| 4K EQ | dusk audio | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 1.0.9 | [link](https://dusk-audio.github.io/) |
+| Multi Comp | dusk audio | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 1.2.9 | [link](https://dusk-audio.github.io/) |
+| Multi Q | dusk audio | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 0.10.4 | [link](https://dusk-audio.github.io/) |
+| TAL-EQ | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
 
 ### Time & Spatial
 
-| Name | Vendor | Open Source | Free Version | Installs In-App | Formats | License | Version | Site |
-|------|--------|-------------|--------------|-----------------|---------|---------|---------|------|
-| Dragonfly Reverb | Michael Willis | Yes | Yes | Yes | CLAP, VST3, LV2 | [GPL-3.0](https://github.com/michaelwillis/dragonfly-reverb/blob/master/LICENSE) | 3.2.10 | [link](https://github.com/michaelwillis/dragonfly-reverb) |
-| KlangFalter | DISTRHO Ports | Yes | Yes | Yes | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
-| MVerb | DISTRHO | Yes | Yes | Yes | LV2 | — | 1.1 | [link](https://distrho.sourceforge.io/) |
-| Pitched Delay | DISTRHO Ports | Yes | Yes | Yes | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
-| CHOW Phaser | Chowdhury DSP | Yes | Yes | Yes | VST3, LV2 | [BSD](https://github.com/jatinchowdhury18/ChowPhaser/blob/master/LICENSE) | 1.1.1 | [link](https://github.com/jatinchowdhury18/ChowPhaser) |
-| Room Reverb | ElephantDSP | Yes | Yes | Yes | CLAP, LV2, VST3 | [GPL-3.0](https://github.com/cvde/RoomReverb/blob/main/LICENSE) | 1.4.1 | [link](https://github.com/cvde/RoomReverb) |
-| DEL2 | magnetophon | Yes | Yes | Yes | VST3, CLAP | [AGPL-3.0](https://github.com/magnetophon/DEL2/blob/main/LICENSE) | 0.2.0 | [link](https://github.com/magnetophon/DEL2/) |
-| Panoramatone | PilCAki | No | Yes | Yes | VST3 | — | 0.2.0 | [link](https://pilcaki.github.io/sunbunny/) |
-| Tentacles | PilCAki | No | Yes | No | VST3 | — | — | [link](https://pilcaki.github.io/sunbunny/plugins/tentacles/) |
-| Aelapse | smiarx | Yes | Yes | Yes | VST3, LV2 | [GPL-3.0](https://github.com/smiarx/aelapse/blob/develop/LICENSE) | 1.0.1 | [link](https://github.com/smiarx/aelapse/) |
-| TapeMachine | dusk audio | Yes | Yes | Yes | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 1.0.6 | [link](https://dusk-audio.github.io/) |
-| DuskVerb | dusk audio | Yes | Yes | Yes | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 0.5.3 | [link](https://dusk-audio.github.io/) |
-| WetDelay | yonie | Yes | Yes | Yes | VST3 | [MIT](https://github.com/yonie/WetDelay/blob/main/LICENSE) | 1.1.4 | [link](https://github.com/yonie/WetDelay/) |
-| WetReverb | yonie | Yes | Yes | Yes | VST3 | [MIT](https://github.com/yonie/WetReverb/blob/main/LICENSE) | 1.0.1 | [link](https://github.com/yonie/WetReverb/) |
-| TAL-G-Verb | TAL Software | No | No | Yes | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
-| TAL-Dub-X | TAL Software | No | No | Yes | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
+| Name | Vendor | Open Source | Free Version | Install Mode | Formats | License | Version | Site |
+|------|--------|-------------|--------------|--------------|---------|---------|---------|------|
+| Dragonfly Reverb | Michael Willis | Yes | Yes | Direct | CLAP, VST3, LV2 | [GPL-3.0](https://github.com/michaelwillis/dragonfly-reverb/blob/master/LICENSE) | 3.2.10 | [link](https://github.com/michaelwillis/dragonfly-reverb) |
+| KlangFalter | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
+| MVerb | DISTRHO | Yes | Yes | Direct | LV2 | — | 1.1 | [link](https://distrho.sourceforge.io/) |
+| Pitched Delay | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
+| CHOW Phaser | Chowdhury DSP | Yes | Yes | Direct | VST3, LV2 | [BSD](https://github.com/jatinchowdhury18/ChowPhaser/blob/master/LICENSE) | 1.1.1 | [link](https://github.com/jatinchowdhury18/ChowPhaser) |
+| Room Reverb | ElephantDSP | Yes | Yes | Direct | CLAP, LV2, VST3 | [GPL-3.0](https://github.com/cvde/RoomReverb/blob/main/LICENSE) | 1.4.1 | [link](https://github.com/cvde/RoomReverb) |
+| DEL2 | magnetophon | Yes | Yes | Direct | VST3, CLAP | [AGPL-3.0](https://github.com/magnetophon/DEL2/blob/main/LICENSE) | 0.2.0 | [link](https://github.com/magnetophon/DEL2/) |
+| Panoramatone | PilCAki | No | Yes | Assisted | VST3 | — | 0.2.0 | [link](https://pilcaki.github.io/sunbunny/) |
+| Tentacles | PilCAki | No | Yes | Assisted | VST3 | — | — | [link](https://pilcaki.github.io/sunbunny/plugins/tentacles/) |
+| Aelapse | smiarx | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/smiarx/aelapse/blob/develop/LICENSE) | 1.0.1 | [link](https://github.com/smiarx/aelapse/) |
+| TapeMachine | dusk audio | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 1.0.6 | [link](https://dusk-audio.github.io/) |
+| DuskVerb | dusk audio | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 0.5.3 | [link](https://dusk-audio.github.io/) |
+| WetDelay | yonie | Yes | Yes | Direct | VST3 | [MIT](https://github.com/yonie/WetDelay/blob/main/LICENSE) | 1.1.4 | [link](https://github.com/yonie/WetDelay/) |
+| WetReverb | yonie | Yes | Yes | Direct | VST3 | [MIT](https://github.com/yonie/WetReverb/blob/main/LICENSE) | 1.0.1 | [link](https://github.com/yonie/WetReverb/) |
+| TAL-G-Verb | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
+| TAL-Dub-X | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
 
 ### Creative & Utility
 
-| Name | Vendor | Open Source | Free Version | Installs In-App | Formats | License | Version | Site |
-|------|--------|-------------|--------------|-----------------|---------|---------|---------|------|
-| Noise Repellent | lucianodato | Yes | Yes | Yes | LV2 | [LGPL-3.0](https://github.com/lucianodato/noise-repellent/blob/master/LICENSE) | 0.2.5 | [link](https://github.com/lucianodato/noise-repellent/) |
-| EasySSP | DISTRHO Ports | Yes | Yes | Yes | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
-| Stereo Source Separator | DISTRHO Ports | Yes | Yes | Yes | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
-| DPF Plugins | DISTRHO | Yes | Yes | Yes | CLAP, VST3, LV2 | [Various](https://github.com/DISTRHO/DPF-Plugins/blob/main/LICENSE) | 1.7 | [link](https://distrho.sourceforge.io/) |
-| Arctican Plugins | DISTRHO Ports | Yes | Yes | Yes | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
-| dRowAudio Plugins | DISTRHO Ports | Yes | Yes | Yes | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
-| Juced Plugins | DISTRHO Ports | Yes | Yes | Yes | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
-| NDC Plugins | DISTRHO | Yes | Yes | Yes | LV2 | — | 1.1 | [link](https://distrho.sourceforge.io/) |
-| TAL Plugins | DISTRHO Ports | Yes | Yes | Yes | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
-| CHOW Tape Model | Chowdhury DSP | Yes | Yes | Yes | CLAP, VST3, LV2 | [GPL-3.0](https://github.com/jatinchowdhury18/AnalogTapeModel/blob/master/LICENSE) | 2.11.4 | [link](https://github.com/jatinchowdhury18/AnalogTapeModel) |
-| ChowMultiTool | Chowdhury DSP | Yes | Yes | Yes | CLAP, LV2, VST3 | [GPL-3.0](https://github.com/Chowdhury-DSP/ChowMultiTool/blob/main/LICENSE) | 1.1.0 | [link](https://github.com/Chowdhury-DSP/ChowMultiTool) |
-| MPE Emulator | Attila M. Magyar | Yes | Yes | Yes | VST3 | [GPL-3.0](https://github.com/attilammagyar/mpe-emulator/blob/main/LICENSE.txt) | 1.2.3 | [link](https://github.com/attilammagyar/mpe-emulator) |
-| ZL Splitter | ZL Audio | Yes | Yes | Yes | VST3, LV2 | — | 0.3.0 | [link](https://github.com/ZL-Audio/ZLSplitter) |
-| TAL-DAC | TAL Software | No | No | Yes | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
-| INTERSECT | tucktuckg00se | Yes | Yes | Yes | VST3 | [GPL-3.0](https://github.com/tucktuckg00se/INTERSECT/blob/main/LICENSE) | 0.10.8 | [link](https://github.com/tucktuckg00se/INTERSECT/) |
-| Spectrus | Morphulus | No | Yes | Yes | VST3, LV2 | — | 1.1.1 | [link](https://morphulus.com/) |
-| WarpCore | Manas World | Yes | Yes | Yes | LV2, VST3 | [GPL-3.0](https://github.com/ManasWolrd/WarpCore/blob/main/LICENSE) | 0.0.11 | [link](https://github.com/ManasWolrd/WarpCore/) |
-| Chord Analyzer | dusk audio | Yes | Yes | Yes | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 1.1.1 | [link](https://dusk-audio.github.io/) |
-| Zam Plugin Suite | ZamAudio | Yes | Yes | Yes | LV2 | [GPL-2.0](https://github.com/zamaudio/zam-plugins/blob/master/COPYING) | 4.5 | [link](https://www.zamaudio.com/?p=976) |
+| Name | Vendor | Open Source | Free Version | Install Mode | Formats | License | Version | Site |
+|------|--------|-------------|--------------|--------------|---------|---------|---------|------|
+| Noise Repellent | lucianodato | Yes | Yes | Direct | LV2 | [LGPL-3.0](https://github.com/lucianodato/noise-repellent/blob/master/LICENSE) | 0.2.5 | [link](https://github.com/lucianodato/noise-repellent/) |
+| EasySSP | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
+| Stereo Source Separator | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
+| DPF Plugins | DISTRHO | Yes | Yes | Direct | CLAP, VST3, LV2 | [Various](https://github.com/DISTRHO/DPF-Plugins/blob/main/LICENSE) | 1.7 | [link](https://distrho.sourceforge.io/) |
+| Arctican Plugins | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
+| dRowAudio Plugins | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
+| Juced Plugins | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
+| NDC Plugins | DISTRHO | Yes | Yes | Direct | LV2 | — | 1.1 | [link](https://distrho.sourceforge.io/) |
+| TAL Plugins | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
+| CHOW Tape Model | Chowdhury DSP | Yes | Yes | Direct | CLAP, VST3, LV2 | [GPL-3.0](https://github.com/jatinchowdhury18/AnalogTapeModel/blob/master/LICENSE) | 2.11.4 | [link](https://github.com/jatinchowdhury18/AnalogTapeModel) |
+| ChowMultiTool | Chowdhury DSP | Yes | Yes | Direct | CLAP, LV2, VST3 | [GPL-3.0](https://github.com/Chowdhury-DSP/ChowMultiTool/blob/main/LICENSE) | 1.1.0 | [link](https://github.com/Chowdhury-DSP/ChowMultiTool) |
+| MPE Emulator | Attila M. Magyar | Yes | Yes | Direct | VST3 | [GPL-3.0](https://github.com/attilammagyar/mpe-emulator/blob/main/LICENSE.txt) | 1.2.3 | [link](https://github.com/attilammagyar/mpe-emulator) |
+| ZL Splitter | ZL Audio | Yes | Yes | Direct | VST3, LV2 | — | 0.3.0 | [link](https://github.com/ZL-Audio/ZLSplitter) |
+| TAL-DAC | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
+| INTERSECT | tucktuckg00se | Yes | Yes | Direct | VST3 | [GPL-3.0](https://github.com/tucktuckg00se/INTERSECT/blob/main/LICENSE) | 0.10.8 | [link](https://github.com/tucktuckg00se/INTERSECT/) |
+| Spectrus | Morphulus | No | Yes | Assisted | VST3, LV2 | — | 1.1.1 | [link](https://morphulus.com/) |
+| WarpCore | Manas World | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/ManasWolrd/WarpCore/blob/main/LICENSE) | 0.0.11 | [link](https://github.com/ManasWolrd/WarpCore/) |
+| Chord Analyzer | dusk audio | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 1.1.1 | [link](https://dusk-audio.github.io/) |
+| Zam Plugin Suite | ZamAudio | Yes | Yes | Direct | LV2 | [GPL-2.0](https://github.com/zamaudio/zam-plugins/blob/master/COPYING) | 4.5 | [link](https://www.zamaudio.com/?p=976) |
 
 ## Utilities
 
 ### Creative & Desktop
 
-| Name | Vendor | Open Source | Free Version | Installs In-App | Formats | License | Version | Site |
-|------|--------|-------------|--------------|-----------------|---------|---------|---------|------|
-| Ossia Score | ossia | Yes | Yes | Yes | — | — | 3.8.2 | [link](https://ossia.io/) |
-| BambooTracker | BambooTracker | Yes | Yes | Yes | — | — | 0.6.5 | [link](https://bambootracker.github.io/BambooTracker/) |
-| MilkyTracker | MilkyTracker | Yes | Yes | Yes | — | — | 1.05.01 | [link](https://milkytracker.org/) |
-| MuseScore Studio | MuseScore | Yes | Yes | Yes | — | [GPL-2.0](https://github.com/musescore/MuseScore/blob/main/LICENSE.txt) | 4.6.5 | [link](https://cdn.jsdelivr.net/musescore/) |
-| Declick | Michael Wahl | Yes | Yes | Yes | — | [GPL-3.0](https://home.snafu.de/wahlm/dl8hbs/declick.html) | 0.6.5 | [link](https://home.snafu.de/) |
+| Name | Vendor | Open Source | Free Version | Install Mode | Formats | License | Version | Site |
+|------|--------|-------------|--------------|--------------|---------|---------|---------|------|
+| Ossia Score | ossia | Yes | Yes | Direct | — | — | 3.8.2 | [link](https://ossia.io/) |
+| BambooTracker | BambooTracker | Yes | Yes | Direct | — | — | 0.6.5 | [link](https://bambootracker.github.io/BambooTracker/) |
+| MilkyTracker | MilkyTracker | Yes | Yes | Direct | — | — | 1.05.01 | [link](https://milkytracker.org/) |
+| MuseScore Studio | MuseScore | Yes | Yes | Direct | — | [GPL-2.0](https://github.com/musescore/MuseScore/blob/main/LICENSE.txt) | 4.6.5 | [link](https://cdn.jsdelivr.net/musescore/) |
+| Declick | Michael Wahl | Yes | Yes | Direct | — | [GPL-3.0](https://home.snafu.de/wahlm/dl8hbs/declick.html) | 0.6.5 | [link](https://home.snafu.de/) |
 
 ### System Tuning
 
-| Name | Vendor | Open Source | Free Version | Installs In-App | Formats | License | Version | Site |
-|------|--------|-------------|--------------|-----------------|---------|---------|---------|------|
-| RTCQS | rtcqs | Yes | Yes | Yes | — | [MIT](https://spdx.github.io/spdx-spec/v3.0.1/annexes/spdx-license-expressions/) | — | [link](https://pypi.org/project/rtcqs/) |
+| Name | Vendor | Open Source | Free Version | Install Mode | Formats | License | Version | Site |
+|------|--------|-------------|--------------|--------------|---------|---------|---------|------|
+| RTCQS | rtcqs | Yes | Yes | Direct | — | [MIT](https://spdx.github.io/spdx-spec/v3.0.1/annexes/spdx-license-expressions/) | — | [link](https://pypi.org/project/rtcqs/) |
 
 ---
 _Total: 121 packages._

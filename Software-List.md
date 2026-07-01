@@ -141,6 +141,12 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | Multi Comp | dusk audio | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 1.2.9 | [link](https://dusk-audio.github.io/) |
 | Multi Q | dusk audio | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 0.10.4 | [link](https://dusk-audio.github.io/) |
 | TAL-EQ | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
+| TDR Infrasonic | Tokyo Dawn Labs | No | No | Assisted | VST3 | — | — | [link](https://www.tokyodawn.net/tdr-infrasonic/) |
+| TDR Elliptical | Tokyo Dawn Labs | No | No | Assisted | VST3 | — | — | [link](https://www.tokyodawn.net/tdr-elliptical/) |
+| TDR Ultrasonic | Tokyo Dawn Labs | No | No | Assisted | VST3 | — | — | [link](https://www.tokyodawn.net/tdr-ultrasonic/) |
+| TDR Arbiter | Tokyo Dawn Labs | No | No | Assisted | VST3 | — | — | [link](https://www.tokyodawn.net/tdr-arbiter/) |
+| TDR Limiter 6 GE | Tokyo Dawn Labs | No | No | Assisted | VST3 | — | — | [link](https://www.tokyodawn.net/tdr-limiter6-ge/) |
+| TDR Prism | Tokyo Dawn Labs | No | Yes | Assisted | VST3 | — | — | [link](https://www.tokyodawn.net/tdr-prism/) |
 
 ### Time & Spatial
 
@@ -206,4 +212,4 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | RTCQS | rtcqs | Yes | Yes | Direct | — | [MIT](https://spdx.github.io/spdx-spec/v3.0.1/annexes/spdx-license-expressions/) | — | [link](https://pypi.org/project/rtcqs/) |
 
 ---
-_Total: 121 packages._
+_Total: 127 packages._

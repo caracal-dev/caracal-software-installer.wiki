@@ -41,8 +41,9 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | Virtual ANS | Warmplace | No | Yes | Assisted | — | — | 3.0.4 | [link](https://warmplace.ru/) |
 | Cardinal | DISTRHO | Yes | Yes | Direct | — | [GPL-3.0](https://github.com/DISTRHO/Cardinal/blob/main/LICENSE) | 26.02 | [link](https://distrho.sourceforge.io/) |
 | VCV Rack 2 | VCV | Yes | Yes | Direct | — | — | 2.6.6 | [link](https://vcvrack.com/) |
+| MOD Desktop | MOD Audio | Yes | Yes | Direct | — | [https://github.com/mod-audio/mod-desktop/blob/main/LICENSE](true) | 0.0.12 | [link](DAW) |
 | Surge XT | Surge Synth Team | Yes | Yes | Direct | — | [GPL-3.0](https://github.com/surge-synthesizer/surge/blob/main/LICENSE) | 1.3.4 | [link](https://surge-synthesizer.github.io/) |
-| Wavetable | FigBug | Yes | Yes | Direct | VST2, VST3, LV2 | [BSD](https://github.com/FigBug/Wavetable/blob/main/LICENSE) | — | [link](https://socalabs.com/) |
+| Wavetable_Linux | FigBug | Yes | Yes | Direct | VST2, VST3, LV2 | [BSD](https://github.com/FigBug/Wavetable/blob/main/LICENSE) | — | [link](https://socalabs.com/) |
 | OB-Xf | Surge Synth Team | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/surge-synthesizer/OB-Xf/blob/main/LICENSE) | 1.0.3 | [link](https://surge-synthesizer.github.io/) |
 | Odin2 | TheWaveWarden | Yes | Yes | Direct | CLAP, VST3 | [GPL-3.0](https://github.com/TheWaveWarden/odin2/blob/main/LICENSE) | 2.4.1 | [link](https://thewavewarden.com/pages/odin-2) |
 | TAL-Noisemaker | TAL Software | Yes | Yes | Direct | CLAP, VST2, VST3, LV2 | [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html) | — | [link](https://tal-software.com/) |
@@ -53,12 +54,19 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | Wolpertinger | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
 | RipplerX | tiagolr | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/tiagolr/ripplerx/blob/master/LICENSE) | 1.5.18 | [link](https://github.com/tiagolr/ripplerx) |
 | Yoshimi | Yoshimi | Yes | Yes | Direct | — | [GPL-3.0](https://github.com/Yoshimi/yoshimi/blob/master/COPYING) | 2.3.6.1 | [link](https://yoshimi.sourceforge.io/) |
+| Synthv1 | rncbc | Yes | Yes | Direct | — | [GPL-2.0](https://github.com/rncbc/synthv1/blob/main/LICENSE) | — | [link](https://github.com/rncbc/synthv1/) |
+| Padhv1 | rncbc | Yes | Yes | Direct | — | [GPL-2.0](https://github.com/rncbc/padthv1/blob/main/LICENSE) | — | [link](https://github.com/rncbc/padthv1/) |
 | Ensoniq SD 1 | sojusrecords | Yes | Yes | Direct | VST3 | [GPL-3.0](https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/blob/main/LICENSE) | 0.9.9 | [link](https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/) |
 | KR106 | kayrockscreenprinting | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/kayrockscreenprinting/ultramaster_kr106/blob/main/LICENSE) | — | [link](https://kayrock.org/kr106/) |
 | TB4006 | Robot Planet | No | Yes | Assisted | VST3 | — | — | [link](https://www.robotplanet.dk/) |
 | Suboctb | yimrakhee | Yes | Yes | Direct | CLAP, VST3 | [GPL-3.0](https://codeberg.org/yimrakhee/suboctb/src/branch/main/LICENSE) | 0.2.0 | [link](https://codeberg.org/yimrakhee/suboctb/) |
 | Floe | floe audio | Yes | Yes | Direct | VST3 | [GPL-3.0](https://github.com/floe-audio/Floe/blob/main/LICENSES/GPL-3.0-or-later.txt) | 1.1.2 | [link](https://github.com/floe-audio/Floe/) |
 | Floe | floe audio | Yes | Yes | Direct | CLAP | [GPL-3.0](https://github.com/floe-audio/Floe/blob/main/LICENSES/GPL-3.0-or-later.txt) | 1.1.2 | [link](https://github.com/floe-audio/Floe/) |
+| TermenFlux | Hergezod | Yes | Yes | Direct | LV2 | [GPL-3.0](https://github.com/hergezod/TermenFlux/blob/main/LICENSE) | 0.1 | [link](https://github.com/hergezod/TermenFlux) |
+| Commodore 64 SID | Socalabs | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://socalabs.com/) |
+| Nintendo Entertainment System RP2A03 | Socalabs | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://socalabs.com/) |
+| Nintendo Gameboy PAPU | Socalabs | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://socalabs.com/) |
+| Organ | Socalabs | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://socalabs.com/) |
 
 ### Commercial Instruments
 
@@ -77,16 +85,9 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 |------|--------|-------------|--------------|--------------|---------|---------|---------|------|
 | Loopino | brummer10 | Yes | Yes | Direct | — | [BSD](https://github.com/brummer10/Loopino/blob/main/LICENSE) | — | [link](https://github.com/brummer10/Loopino) |
 | Decent Sampler | Decent Samples | No | Yes | Assisted | — | — | 1.18.1 | [link](https://cdn.decentsamples.com/) |
+| Samplv1 | rncbc | Yes | Yes | Direct | — | [GPL-2.0](https://github.com/rncbc/samplv1/blob/main/LICENSE) | — | [link](https://github.com/rncbc/samplv1/) |
 | LooperPedal | rbmannchued | Yes | Yes | Direct | LV2 | [GPL-3.0](https://github.com/rbmannchued/LooperPedal/blob/main/LICENSE) | 0.1.0 | [link](https://github.com/rbmannchued/LooperPedal/) |
 | TAL-Sampler | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
-
-### rncbc Instruments
-
-| Name | Vendor | Open Source | Free Version | Install Mode | Formats | License | Version | Site |
-|------|--------|-------------|--------------|--------------|---------|---------|---------|------|
-| Synthv1 | rncbc | Yes | Yes | Direct | — | [GPL-2.0](https://github.com/rncbc/synthv1/blob/main/LICENSE) | — | [link](https://github.com/rncbc/synthv1/) |
-| Samplv1 | rncbc | Yes | Yes | Direct | — | [GPL-2.0](https://github.com/rncbc/samplv1/blob/main/LICENSE) | — | [link](https://github.com/rncbc/samplv1/) |
-| Padhv1 | rncbc | Yes | Yes | Direct | — | [GPL-2.0](https://github.com/rncbc/padthv1/blob/main/LICENSE) | — | [link](https://github.com/rncbc/padthv1/) |
 
 ### Drums & Percussion
 
@@ -147,6 +148,7 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | TDR Arbiter | Tokyo Dawn Labs | No | No | Assisted | VST3 | — | — | [link](https://www.tokyodawn.net/tdr-arbiter/) |
 | TDR Limiter 6 GE | Tokyo Dawn Labs | No | No | Assisted | VST3 | — | — | [link](https://www.tokyodawn.net/tdr-limiter6-ge/) |
 | TDR Prism | Tokyo Dawn Labs | No | Yes | Assisted | VST3 | — | — | [link](https://www.tokyodawn.net/tdr-prism/) |
+| WSTD MSEQ | Wasted Audio | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://wasted.audio/software/wstd_mseq) |
 
 ### Time & Spatial
 
@@ -212,4 +214,4 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | RTCQS | rtcqs | Yes | Yes | Direct | — | [MIT](https://spdx.github.io/spdx-spec/v3.0.1/annexes/spdx-license-expressions/) | — | [link](https://pypi.org/project/rtcqs/) |
 
 ---
-_Total: 127 packages._
+_Total: 134 packages._

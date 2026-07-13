@@ -66,7 +66,7 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | Commodore 64 SID | Socalabs | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://socalabs.com/) |
 | Nintendo Entertainment System RP2A03 | Socalabs | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://socalabs.com/) |
 | Nintendo Gameboy PAPU | Socalabs | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://socalabs.com/) |
-| Organ | Socalabs | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://socalabs.com/) |
+| socalabs-organ | Socalabs | No | Yes | Assisted | — | — | — | — |
 
 ### Commercial Instruments
 
@@ -138,7 +138,7 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | Luftikus | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
 | ZL Compressor | ZL Audio | Yes | Yes | Direct | VST3, LV2 | — | 0.5.0 | [link](https://github.com/ZL-Audio/ZLCompressor) |
 | ZL Equalizer 2 | ZL Audio | Yes | Yes | Direct | VST3, LV2 | — | 1.1.1 | [link](https://github.com/ZL-Audio/ZLEqualizer) |
-| 4K EQ | dusk audio | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 1.0.9 | [link](https://dusk-audio.github.io/) |
+| 4K EQ | dusk audio | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 1.0.10 | [link](https://dusk-audio.github.io/) |
 | Multi Comp | dusk audio | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 1.2.9 | [link](https://dusk-audio.github.io/) |
 | Multi Q | dusk audio | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 0.10.4 | [link](https://dusk-audio.github.io/) |
 | TAL-EQ | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
@@ -164,7 +164,7 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | Panoramatone | PilCAki | No | Yes | Assisted | VST3 | — | 0.2.0 | [link](https://pilcaki.github.io/sunbunny/) |
 | Tentacles | PilCAki | No | Yes | Assisted | VST3 | — | — | [link](https://pilcaki.github.io/sunbunny/plugins/tentacles/) |
 | Aelapse | smiarx | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/smiarx/aelapse/blob/develop/LICENSE) | 1.0.1 | [link](https://github.com/smiarx/aelapse/) |
-| TapeMachine | dusk audio | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 1.0.6 | [link](https://dusk-audio.github.io/) |
+| TapeMachine | dusk audio | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 1.0.9 | [link](https://dusk-audio.github.io/) |
 | DuskVerb | dusk audio | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 0.5.3 | [link](https://dusk-audio.github.io/) |
 | WetDelay | yonie | Yes | Yes | Direct | VST3 | [MIT](https://github.com/yonie/WetDelay/blob/main/LICENSE) | 1.1.4 | [link](https://github.com/yonie/WetDelay/) |
 | WetReverb | yonie | Yes | Yes | Direct | VST3 | [MIT](https://github.com/yonie/WetReverb/blob/main/LICENSE) | 1.0.1 | [link](https://github.com/yonie/WetReverb/) |

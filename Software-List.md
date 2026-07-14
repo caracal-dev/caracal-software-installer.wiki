@@ -21,6 +21,7 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | REAPER | Cockos | No | No | Assisted | — | — | 765 | [link](https://www.reaper.fm/) |
 | Renoise | Renoise | No | No | Assisted | — | — | 3.5.4 | [link](https://files.renoise.com/) |
 | Bitwig Studio | Bitwig | No | No | Assisted | — | — | — | [link](https://www.bitwig.com/) |
+| Tape 16 | EMR Music Group | No | No | Assisted | — | — | 0.9.310 | [link](DAW) |
 
 ### Open & Free DAWs
 
@@ -66,7 +67,7 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | Commodore 64 SID | Socalabs | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://socalabs.com/) |
 | Nintendo Entertainment System RP2A03 | Socalabs | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://socalabs.com/) |
 | Nintendo Gameboy PAPU | Socalabs | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://socalabs.com/) |
-| socalabs-organ | Socalabs | No | Yes | Assisted | — | — | — | — |
+| Organ | Socalabs | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://socalabs.com/) |
 
 ### Commercial Instruments
 
@@ -112,7 +113,6 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | BYOD | Chowdhury DSP | Yes | Yes | Direct | CLAP, VST3, LV2 | [GPL-3.0](https://github.com/Chowdhury-DSP/BYOD/blob/main/LICENSE) | 1.3.0 | [link](https://chowdsp.com/) |
 | Neural Amp Modeler | Mike Oliphant | Yes | Yes | Direct | LV2 | [MIT](https://github.com/sdatkinson/NeuralAmpModelerPlugin/blob/main/LICENSE) | 0.1.9 | [link](https://www.neuralampmodeler.com/) |
 | AIDA-X | AidaDSP | Yes | Yes | Direct | CLAP, VST3, LV2 | [GPL-3.0](https://github.com/AidaDSP/AIDA-X/blob/main/LICENSE) | 1.1.0 | [link](https://aida-x.cc/) |
-| NeAmpMod The Tweed | danielwray | Yes | Yes | Direct | VST3 | [GPL-3.0](https://github.com/danielwray/neampmod-the-tweed/blob/main/LICENSE) | 2.0.1 | [link](https://github.com/danielwray/neampmod-the-tweed/) |
 | NeAmpMod The Tweed | danielwray | Yes | Yes | Direct | CLAP | [GPL-3.0](https://github.com/danielwray/neampmod-the-tweed/blob/main/LICENSE) | 2.0.1 | [link](https://github.com/danielwray/neampmod-the-tweed/) |
 | Chow Centaur | Chowdhury DSP | Yes | Yes | Direct | VST3, LV2 | [BSD](https://github.com/jatinchowdhury18/KlonCentaur/blob/master/LICENSE) | 1.4.0 | [link](https://github.com/jatinchowdhury18/KlonCentaur) |
 | Ratatouille | brummer10 | Yes | Yes | Direct | LV2 | [BSD](https://github.com/brummer10/Ratatouille.lv2/blob/main/LICENSE) | 0.9.11 | [link](https://github.com/brummer10/Ratatouille.lv2) |
@@ -149,6 +149,13 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | TDR Limiter 6 GE | Tokyo Dawn Labs | No | No | Assisted | VST3 | — | — | [link](https://www.tokyodawn.net/tdr-limiter6-ge/) |
 | TDR Prism | Tokyo Dawn Labs | No | Yes | Assisted | VST3 | — | — | [link](https://www.tokyodawn.net/tdr-prism/) |
 | WSTD MSEQ | Wasted Audio | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://wasted.audio/software/wstd_mseq) |
+| Legend Channel | PAA Audio | No | No | Assisted | VST3 | — | — | [link](https://paa-audio.de/plugins/legend-channel) |
+| Not Another Glue-Comp | PAA Audio | No | No | Assisted | VST3 | — | — | [link](https://paa-audio.de/plugins/not-another-glue-comp) |
+| ToneShiftEQ | Hermann | Yes | Yes | Direct | LV2 | [BSD 3 Clause](https://github.com/brummer10/ToneShiftEQ/blob/main/LICENSE) | 0.4.0 | [link](https://github.com/brummer10/ToneShiftEQ) |
+| APU Loudness Meter | APU Software | No | Yes | Assisted | VST3 | — | 5.6.2 | [link](https://apu.software/download/#ref-meter) |
+| APU Loudness Leveler | APU Software | No | No | Assisted | VST3 | — | 5.6.2 | [link](https://apu.software/download/#ref-leveler) |
+| APU Loudness Compressor | APU Software | No | No | Assisted | VST3 | — | 5.6.2 | [link](https://apu.software/download/#ref-compressor) |
+| APU Loudness Limiter | APU Software | No | No | Assisted | VST3 | — | 5.6.2 | [link](https://apu.software/download/#ref-limiter) |
 
 ### Time & Spatial
 
@@ -170,6 +177,9 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | WetReverb | yonie | Yes | Yes | Direct | VST3 | [MIT](https://github.com/yonie/WetReverb/blob/main/LICENSE) | 1.0.1 | [link](https://github.com/yonie/WetReverb/) |
 | TAL-G-Verb | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
 | TAL-Dub-X | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
+| DLAY Lite | FRCTL Audio | No | Yes | Assisted | CLAP, VST3 | — | — | [link](https://frctlaudio.com/products/dlay-lite) |
+| DLAY | FRCTL Audio | No | No | Assisted | CLAP, VST3 | — | — | [link](https://frctlaudio.com/products/dlay) |
+| Vintage Delay | PAA Audio | No | No | Assisted | VST3 | — | — | [link](https://paa-audio.de/plugins/vintage-delay) |
 
 ### Creative & Utility
 
@@ -194,6 +204,9 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | WarpCore | Manas World | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/ManasWolrd/WarpCore/blob/main/LICENSE) | 0.0.11 | [link](https://github.com/ManasWolrd/WarpCore/) |
 | Chord Analyzer | dusk audio | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/dusk-audio/dusk-audio-plugins/blob/main/LICENSE) | 1.1.1 | [link](https://dusk-audio.github.io/) |
 | Zam Plugin Suite | ZamAudio | Yes | Yes | Direct | LV2 | [GPL-2.0](https://github.com/zamaudio/zam-plugins/blob/master/COPYING) | 4.5 | [link](https://www.zamaudio.com/?p=976) |
+| agnarohm v2 | iraisynn attinom | No | No | Assisted | CLAP, LV2, VST3 | — | — | [link](https://iraisynn-attinom.itch.io/agnarohm-v2) |
+| Tape56K | PAA Audio | No | No | Assisted | VST3 | — | — | [link](https://paa-audio.de/plugins/tape56k) |
+| APU Dynamics Optimizer | APU Software | No | No | Assisted | — | — | 5.6.2 | [link](Optimizer) |
 
 ## Utilities
 
@@ -205,7 +218,8 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | BambooTracker | BambooTracker | Yes | Yes | Direct | — | — | 0.6.5 | [link](https://bambootracker.github.io/BambooTracker/) |
 | MilkyTracker | MilkyTracker | Yes | Yes | Direct | — | — | 1.05.01 | [link](https://milkytracker.org/) |
 | MuseScore Studio | MuseScore | Yes | Yes | Direct | — | [GPL-2.0](https://github.com/musescore/MuseScore/blob/main/LICENSE.txt) | 4.6.5 | [link](https://cdn.jsdelivr.net/musescore/) |
-| Declick | Michael Wahl | Yes | Yes | Direct | — | [GPL-3.0](https://home.snafu.de/wahlm/dl8hbs/declick.html) | 0.6.5 | [link](https://home.snafu.de/) |
+| EasyLink | PAA Audio | No | Yes | Assisted | VST3 | — | — | [link](https://paa-audio.de/plugins/easylink) |
+| Unshuffle | calloga | Yes | Yes | Direct | — | [MIT](https://github.com/calloga/unshuffle/blob/main/LICENSE) | 1.0.2 | [link](https://calloga.com/) |
 
 ### System Tuning
 
@@ -214,4 +228,4 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | RTCQS | rtcqs | Yes | Yes | Direct | — | [MIT](https://spdx.github.io/spdx-spec/v3.0.1/annexes/spdx-license-expressions/) | — | [link](https://pypi.org/project/rtcqs/) |
 
 ---
-_Total: 134 packages._
+_Total: 148 packages._

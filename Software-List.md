@@ -116,6 +116,9 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | NeAmpMod The Tweed | danielwray | Yes | Yes | Direct | CLAP | [GPL-3.0](https://github.com/danielwray/neampmod-the-tweed/blob/main/LICENSE) | 2.0.1 | [link](https://github.com/danielwray/neampmod-the-tweed/) |
 | Chow Centaur | Chowdhury DSP | Yes | Yes | Direct | VST3, LV2 | [BSD](https://github.com/jatinchowdhury18/KlonCentaur/blob/master/LICENSE) | 1.4.0 | [link](https://github.com/jatinchowdhury18/KlonCentaur) |
 | Ratatouille | brummer10 | Yes | Yes | Direct | LV2 | [BSD](https://github.com/brummer10/Ratatouille.lv2/blob/main/LICENSE) | 0.9.11 | [link](https://github.com/brummer10/Ratatouille.lv2) |
+| Guitarix | brummer10 | Yes | Yes | Direct | LV2 | [GPL-2.0+](https://github.com/brummer10/guitarix/blob/trunk/COPYING) | 0.47.0 | [link](https://guitarix.org/) |
+| NeuralRack | brummer10 | Yes | Yes | Direct | CLAP | [BSD-3-Clause](https://github.com/brummer10/NeuralRack/blob/main/LICENSE) | 0.3.3 | [link](https://github.com/brummer10/NeuralRack) |
+| The Victor | danielwray | Yes | Yes | Direct | CLAP | [GPL-3.0](https://github.com/danielwray/neampmod-the-victor/blob/main/LICENSE) | 2.2.0 | [link](https://github.com/danielwray/neampmod-the-victor) |
 | TS-M1N3 | GuitarML | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/GuitarML/TS-M1N3/blob/main/LICENSE.txt) | 1.2.0 | [link](https://github.com/GuitarML/TS-M1N3) |
 | Chameleon | GuitarML | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/GuitarML/Chameleon/blob/main/LICENSE.txt) | 1.2.0 | [link](https://github.com/GuitarML/Chameleon) |
 | SmartAmp | GuitarML | Yes | Yes | Direct | VST3, LV2 | [Apache-2.0](https://github.com/GuitarML/SmartGuitarAmp/blob/main/LICENSE.txt) | 1.3 | [link](https://github.com/GuitarML/SmartGuitarAmp) |
@@ -156,6 +159,13 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | APU Loudness Leveler | APU Software | No | No | Assisted | VST3 | — | 5.6.2 | [link](https://apu.software/download/#ref-leveler) |
 | APU Loudness Compressor | APU Software | No | No | Assisted | VST3 | — | 5.6.2 | [link](https://apu.software/download/#ref-compressor) |
 | APU Loudness Limiter | APU Software | No | No | Assisted | VST3 | — | 5.6.2 | [link](https://apu.software/download/#ref-limiter) |
+| Lamb | magnetophon | Yes | Yes | Direct | CLAP, VST3 | [AGPL-3.0](https://github.com/magnetophon/lamb-rs/blob/main/LICENSE.md) | 2.1.0 | [link](https://github.com/magnetophon/lamb-rs) |
+| Squeezer | mzuther | Yes | Yes | Direct | VST2 | [GPL-3.0](https://github.com/mzuther/Squeezer/blob/master/LICENSE) | 2.5.4 | [link](https://github.com/mzuther/Squeezer) |
+| calf-compressor | Calf Studio Gear | No | Yes | Assisted | — | — | — | — |
+| calf-mono-compressor | Calf Studio Gear | No | Yes | Assisted | — | — | — | — |
+| calf-multiband-compressor | Calf Studio Gear | No | Yes | Assisted | — | — | — | — |
+| calf-sidechain-compressor | Calf Studio Gear | No | Yes | Assisted | — | — | — | — |
+| pnch | unplugred | No | Yes | Assisted | — | — | — | — |
 
 ### Time & Spatial
 
@@ -228,4 +238,4 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | RTCQS | rtcqs | Yes | Yes | Direct | — | [MIT](https://spdx.github.io/spdx-spec/v3.0.1/annexes/spdx-license-expressions/) | — | [link](https://pypi.org/project/rtcqs/) |
 
 ---
-_Total: 148 packages._
+_Total: 158 packages._

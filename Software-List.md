@@ -30,6 +30,7 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | Helio | Helio | Yes | Yes | Direct | — | — | 3.17 | [link](https://helio.fm/) |
 | Shoopdaloop | Sander Vocke | Yes | Yes | Direct | — | — | 0.2.0 | [link](https://github.com/SanderVocke/shoopdaloop) |
 | Stargate | Stargate | Yes | Yes | Direct | — | — | 24.02.2 | [link](https://github.com/stargatedaw/stargate) |
+| LMMS | LMMS | Yes | Yes | Direct | — | [GPL-2.0](https://github.com/LMMS/lmms/blob/master/LICENSE) | 1.2.2 | [link](https://lmms.io/) |
 | Zrythm | Zrythm | Yes | Yes | Direct | — | — | 1.0.0 | [link](https://www.zrythm.org/) |
 
 ## Virtual Instruments
@@ -84,10 +85,10 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 
 | Name | Vendor | Open Source | Free Version | Install Mode | Formats | License | Version | Site |
 |------|--------|-------------|--------------|--------------|---------|---------|---------|------|
-| Loopino | brummer10 | Yes | Yes | Direct | — | [BSD](https://github.com/brummer10/Loopino/blob/main/LICENSE) | — | [link](https://github.com/brummer10/Loopino) |
 | Decent Sampler | Decent Samples | No | Yes | Assisted | — | — | 1.18.1 | [link](https://cdn.decentsamples.com/) |
 | Samplv1 | rncbc | Yes | Yes | Direct | — | [GPL-2.0](https://github.com/rncbc/samplv1/blob/main/LICENSE) | — | [link](https://github.com/rncbc/samplv1/) |
 | LooperPedal | rbmannchued | Yes | Yes | Direct | LV2 | [GPL-3.0](https://github.com/rbmannchued/LooperPedal/blob/main/LICENSE) | 0.1.0 | [link](https://github.com/rbmannchued/LooperPedal/) |
+| Loopino (CLAP) | brummer10 | Yes | Yes | Direct | CLAP | — | 0.9.6 | [link](true) |
 | TAL-Sampler | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
 
 ### Drums & Percussion
@@ -127,6 +128,10 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | EpochAmp | GuitarML | No | Yes | Assisted | VST3, LV2 | — | 1.0 | [link](https://github.com/GuitarML/Releases) |
 | NeuralPi | GuitarML | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/GuitarML/NeuralPi/blob/main/LICENSE.txt) | 1.3.0 | [link](https://github.com/GuitarML/NeuralPi) |
 | The Prince | GuitarML | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/GuitarML/PrincePedal/blob/main/LICENSE.txt) | 1.0 | [link](https://github.com/GuitarML/PrincePedal) |
+| Fire | jerryuhoo | Yes | Yes | Direct | CLAP, VST3 | [AGPL-3.0](https://github.com/jerryuhoo/Fire/blob/master/LICENSE.md) | 1.5.0 | [link](https://github.com/jerryuhoo/Fire) |
+| PeakEater | vvvar | Yes | Yes | Direct | CLAP, LV2, VST3 | [GPL-3.0](https://github.com/vvvar/PeakEater/blob/master/LICENSE.md) | 0.8.2 | [link](https://github.com/vvvar/PeakEater) |
+| Plasma | Dimethoxy | Yes | Yes | Direct | LV2, VST3 | [AGPL-3.0](https://github.com/Dimethoxy/Plasma/blob/main/LICENSE) | 1.2.1 | [link](https://github.com/Dimethoxy/Plasma) |
+| Setekh | fullfxmedia | Yes | Yes | Direct | CLAP | [GPL-3.0](https://github.com/fullfxmedia/setekh/blob/main/LICENSE) | 1.0.13 | [link](https://github.com/fullfxmedia/setekh) |
 
 ### Mixing & Channel Strip
 
@@ -161,11 +166,10 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | APU Loudness Limiter | APU Software | No | No | Assisted | VST3 | — | 5.6.2 | [link](https://apu.software/download/#ref-limiter) |
 | Lamb | magnetophon | Yes | Yes | Direct | CLAP, VST3 | [AGPL-3.0](https://github.com/magnetophon/lamb-rs/blob/main/LICENSE.md) | 2.1.0 | [link](https://github.com/magnetophon/lamb-rs) |
 | Squeezer | mzuther | Yes | Yes | Direct | VST2 | [GPL-3.0](https://github.com/mzuther/Squeezer/blob/master/LICENSE) | 2.5.4 | [link](https://github.com/mzuther/Squeezer) |
-| calf-compressor | Calf Studio Gear | No | Yes | Assisted | — | — | — | — |
-| calf-mono-compressor | Calf Studio Gear | No | Yes | Assisted | — | — | — | — |
-| calf-multiband-compressor | Calf Studio Gear | No | Yes | Assisted | — | — | — | — |
-| calf-sidechain-compressor | Calf Studio Gear | No | Yes | Assisted | — | — | — | — |
-| pnch | unplugred | No | Yes | Assisted | — | — | — | — |
+| Curvessor | unevens | Yes | Yes | Direct | CLAP, VST3 | [GPL-3.0](https://github.com/unevens/Curvessor/blob/master/LICENSE) | master | [link](https://www.unevens.net/curvessor.html) |
+| Valentine | tote-bag-labs | Yes | Yes | Direct | VST3, LV2, CLAP | [GPL-3.0](https://github.com/tote-bag-labs/valentine/blob/main/LICENSE) | 1.0.1 | [link](https://github.com/tote-bag-labs/valentine) |
+| ZeroComp | Jun-Murakami | Yes | Yes | Direct | VST3, LV2, CLAP | [AGPL-3.0](https://github.com/Jun-Murakami/ZeroComp/blob/main/LICENSE) | 1.1.7 | [link](https://github.com/Jun-Murakami/ZeroComp) |
+| ZeroEQ | Jun-Murakami | Yes | Yes | Direct | CLAP, LV2, VST3 | [AGPL-3.0](https://github.com/Jun-Murakami/ZeroEQ/blob/main/LICENSE) | 1.0.7 | [link](https://github.com/Jun-Murakami/ZeroEQ) |
 
 ### Time & Spatial
 
@@ -178,6 +182,7 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | CHOW Phaser | Chowdhury DSP | Yes | Yes | Direct | VST3, LV2 | [BSD](https://github.com/jatinchowdhury18/ChowPhaser/blob/master/LICENSE) | 1.1.1 | [link](https://github.com/jatinchowdhury18/ChowPhaser) |
 | Room Reverb | ElephantDSP | Yes | Yes | Direct | CLAP, LV2, VST3 | [GPL-3.0](https://github.com/cvde/RoomReverb/blob/main/LICENSE) | 1.4.1 | [link](https://github.com/cvde/RoomReverb) |
 | DEL2 | magnetophon | Yes | Yes | Direct | VST3, CLAP | [AGPL-3.0](https://github.com/magnetophon/DEL2/blob/main/LICENSE) | 0.2.0 | [link](https://github.com/magnetophon/DEL2/) |
+| Chow Matrix | Chowdhury DSP | Yes | Yes | Direct | CLAP, VST3, LV2 | [BSD-3-Clause](https://github.com/Chowdhury-DSP/ChowMatrix/blob/main/LICENSE) | 1.3.0 | [link](https://chowdsp.com/products.html#matrix) |
 | Panoramatone | PilCAki | No | Yes | Assisted | VST3 | — | 0.2.0 | [link](https://pilcaki.github.io/sunbunny/) |
 | Tentacles | PilCAki | No | Yes | Assisted | VST3 | — | — | [link](https://pilcaki.github.io/sunbunny/plugins/tentacles/) |
 | Aelapse | smiarx | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/smiarx/aelapse/blob/develop/LICENSE) | 1.0.1 | [link](https://github.com/smiarx/aelapse/) |
@@ -190,6 +195,8 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | DLAY Lite | FRCTL Audio | No | Yes | Assisted | CLAP, VST3 | — | — | [link](https://frctlaudio.com/products/dlay-lite) |
 | DLAY | FRCTL Audio | No | No | Assisted | CLAP, VST3 | — | — | [link](https://frctlaudio.com/products/dlay) |
 | Vintage Delay | PAA Audio | No | No | Assisted | VST3 | — | — | [link](https://paa-audio.de/plugins/vintage-delay) |
+| Aether | Dougal-s | Yes | Yes | Direct | LV2 | [MIT](https://github.com/Dougal-s/Aether/blob/master/LICENSE.md) | 1.2.1 | [link](https://github.com/Dougal-s/Aether) |
+| CloudReverb | xunil-cloud | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/xunil-cloud/CloudReverb/blob/master/LICENSE) | 0.5 | [link](https://github.com/xunil-cloud/CloudReverb) |
 
 ### Creative & Utility
 
@@ -217,8 +224,16 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | agnarohm v2 | iraisynn attinom | No | No | Assisted | CLAP, LV2, VST3 | — | — | [link](https://iraisynn-attinom.itch.io/agnarohm-v2) |
 | Tape56K | PAA Audio | No | No | Assisted | VST3 | — | — | [link](https://paa-audio.de/plugins/tape56k) |
 | APU Dynamics Optimizer | APU Software | No | No | Assisted | — | — | 5.6.2 | [link](Optimizer) |
-
-## Utilities
+| ConsoleX | airwindows | Yes | Yes | Direct | CLAP, VST3 | [MIT](https://github.com/airwindows/ConsoleXPre/blob/main/LICENSE) | 0.0.7 | [link](https://airwindows.com/) |
+| GATE-12 | tiagolr | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/tiagolr/gate12/blob/master/LICENSE) | 1.3.3 | [link](https://github.com/tiagolr/gate12) |
+| master_me | trummerschlunk | Yes | Yes | Direct | CLAP, VST2, VST3, LV2, LADSPA | [GPL-3.0](https://github.com/trummerschlunk/master_me/blob/master/LICENSE) | 1.3.1 | [link](https://github.com/trummerschlunk/master_me) |
+| Panacea | consint | Yes | Yes | Direct | VST2 | [GPL-3.0](https://github.com/consint/Panacea/blob/main/LICENSE) | 1.0.1 | [link](https://www.consint.net/posts/panacea/) |
+| PodcastPlugins | trummerschlunk | Yes | Yes | Direct | CLAP, VST2, VST3, LV2, LADSPA | [GPL-3.0](https://github.com/trummerschlunk/PodcastPlugins/blob/main/LICENSE) | 1.0.0 | [link](https://github.com/trummerschlunk/PodcastPlugins) |
+| reTuner | Kushview | Yes | Yes | Direct | CLAP, VST3, LV2 | [GPL-3.0](https://github.com/kushview/retuner/blob/main/LICENSE) | 1.1.0 | [link](https://kushview.net/product/retuner-download/) |
+| Spectral Shift | trencrumb | Yes | Yes | Direct | CLAP, LV2, VST3 | [MIT](https://github.com/trencrumb/SpectralShift/blob/main/LICENSE) | 0.1.1 | [link](https://github.com/trencrumb/SpectralShift) |
+| K-Meter | mzuther | Yes | Yes | Direct | VST2 | [GPL-3.0](https://github.com/mzuther/K-Meter/blob/master/LICENSE) | 2.8.2 | [link](https://github.com/mzuther/K-Meter) |
+| StompTuner | brummer10 | Yes | Yes | Direct | CLAP, LV2, VST3 | [GPL-3.0-or-later](https://github.com/brummer10/StompTuner/blob/master/LICENSE) | 0.5 | [link](https://github.com/brummer10/StompTuner) |
+| solidArp | SolidFuel | Yes | Yes | Direct | VST3 | [GPL-3.0](https://github.com/SolidFuel/Arp/blob/master/LICENSE) | 0.3.0 | [link](https://github.com/SolidFuel/Arp) |
 
 ### Creative & Desktop
 
@@ -238,4 +253,4 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | RTCQS | rtcqs | Yes | Yes | Direct | — | [MIT](https://spdx.github.io/spdx-spec/v3.0.1/annexes/spdx-license-expressions/) | — | [link](https://pypi.org/project/rtcqs/) |
 
 ---
-_Total: 158 packages._
+_Total: 175 packages._

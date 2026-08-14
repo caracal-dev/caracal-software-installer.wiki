@@ -48,6 +48,13 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | Wavetable_Linux | FigBug | Yes | Yes | Direct | VST2, VST3, LV2 | [BSD](https://github.com/FigBug/Wavetable/blob/main/LICENSE) | — | [link](https://socalabs.com/) |
 | OB-Xf | Surge Synth Team | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/surge-synthesizer/OB-Xf/blob/main/LICENSE) | 1.0.3 | [link](https://surge-synthesizer.github.io/) |
 | Odin2 | TheWaveWarden | Yes | Yes | Direct | CLAP, VST3 | [GPL-3.0](https://github.com/TheWaveWarden/odin2/blob/main/LICENSE) | 2.4.1 | [link](https://thewavewarden.com/pages/odin-2) |
+| Actuate | ardura | Yes | Yes | Direct | CLAP, VST3 | [GPL-3.0](https://github.com/ardura/Actuate/blob/main/LICENSE) | 1.4.5 | [link](https://github.com/ardura/Actuate) |
+| Audible Planets | gregrecco67 | Yes | Yes | Direct | LV2 | [GPL-3.0](https://github.com/gregrecco67/AudiblePlanets/blob/main/LICENSE) | 1.2.3 | [link](https://github.com/gregrecco67/AudiblePlanets) |
+| Chow Kick | Chowdhury DSP | Yes | Yes | Direct | CLAP, VST3, LV2 | [BSD-3-Clause](https://github.com/Chowdhury-DSP/ChowKick/blob/main/LICENSE) | 1.2.0 | [link](https://chowdsp.com/products.html#kick) |
+| Fluida | brummer10 | Yes | Yes | Direct | LV2 | [GPL-2.0](https://github.com/brummer10/Fluida.lv2/blob/master/LICENSE) | 0.9.5 | [link](https://github.com/brummer10/Fluida.lv2) |
+| Geonkick Basic | quamplex | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/quamplex/geonkick/blob/main/LICENSE) | 3.7.0 | [link](https://quamplex.com/geonkick/) |
+| JC303 | midilab | Yes | Yes | Direct | CLAP, VST3, LV2 | [GPL-3.0](https://github.com/midilab/jc303/blob/main/LICENSE) | 0.12.3 | [link](https://midilab.co/jc303/) |
+| JS80P | attilammagyar | Yes | Yes | Direct | VST3 | [GPL-3.0](https://github.com/attilammagyar/js80p/blob/master/LICENSE) | 4.1.1 | [link](https://attilammagyar.github.io/js80p/) |
 | TAL-Noisemaker | TAL Software | Yes | Yes | Direct | CLAP, VST2, VST3, LV2 | [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html) | — | [link](https://tal-software.com/) |
 | Dexed | DISTRHO Ports | Yes | Yes | Direct | LV2 | [GPL-3.0](https://github.com/asb2m10/dexed/blob/master/LICENSE) | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
 | JuceOPL | DISTRHO Ports | Yes | Yes | Direct | LV2 | — | 2018-04-16 | [link](https://distrho.sourceforge.io/) |
@@ -69,6 +76,9 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | Nintendo Entertainment System RP2A03 | Socalabs | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://socalabs.com/) |
 | Nintendo Gameboy PAPU | Socalabs | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://socalabs.com/) |
 | Organ | Socalabs | Yes | Yes | Direct | VST3, LV2, CLAP | GPL-3.0 | — | [link](https://socalabs.com/) |
+| Resonarium | Gabriel Soule | Yes | Yes | Direct | VST3 | [GPL-3.0](https://github.com/gabrielsoule/resonarium/blob/main/LICENSE) | 0.0.11 | [link](https://ccrma.stanford.edu/~gns/) |
+| Six Sines | baconpaul | Yes | Yes | Direct | CLAP, VST3 | [GPL-3.0](https://github.com/baconpaul/six-sines/blob/main/LICENSE.md) | 1.2.1 | [link](https://github.com/baconpaul/six-sines) |
+| Terrain | Aaron Anderson | Yes | Yes | Direct | CLAP, VST3 | [GPL-3.0](https://github.com/aaronaanderson/Terrain/blob/main/LICENSE) | 1.2.2 | [link](https://github.com/aaronaanderson/Terrain) |
 
 ### Commercial Instruments
 
@@ -89,6 +99,9 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | Samplv1 | rncbc | Yes | Yes | Direct | — | [GPL-2.0](https://github.com/rncbc/samplv1/blob/main/LICENSE) | — | [link](https://github.com/rncbc/samplv1/) |
 | LooperPedal | rbmannchued | Yes | Yes | Direct | LV2 | [GPL-3.0](https://github.com/rbmannchued/LooperPedal/blob/main/LICENSE) | 0.1.0 | [link](https://github.com/rbmannchued/LooperPedal/) |
 | Loopino (CLAP) | brummer10 | Yes | Yes | Direct | CLAP | — | 0.9.6 | [link](true) |
+| Ami Sampler | astriiddev | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/astriiddev/Ami-Sampler-VST/blob/master/LICENSE) | 0.7.2 | [link](https://github.com/astriiddev/Ami-Sampler-VST) |
+| Just a Sample | BOBONA | Yes | Yes | Direct | VST3 | [MIT](https://github.com/BOBONA/Just-a-Sample/blob/master/LICENSE) | 1.3.2 | [link](https://bobona.github.io/just-a-sample/) |
+| Loopino (VST2) | brummer10 | Yes | Yes | Direct | VST2 | — | 0.9.6 | [link](true) |
 | TAL-Sampler | TAL Software | No | No | Assisted | CLAP, VST3, VST2 | — | — | [link](https://tal-software.com/) |
 
 ### Drums & Percussion
@@ -183,6 +196,9 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | Room Reverb | ElephantDSP | Yes | Yes | Direct | CLAP, LV2, VST3 | [GPL-3.0](https://github.com/cvde/RoomReverb/blob/main/LICENSE) | 1.4.1 | [link](https://github.com/cvde/RoomReverb) |
 | DEL2 | magnetophon | Yes | Yes | Direct | VST3, CLAP | [AGPL-3.0](https://github.com/magnetophon/DEL2/blob/main/LICENSE) | 0.2.0 | [link](https://github.com/magnetophon/DEL2/) |
 | Chow Matrix | Chowdhury DSP | Yes | Yes | Direct | CLAP, VST3, LV2 | [BSD-3-Clause](https://github.com/Chowdhury-DSP/ChowMatrix/blob/main/LICENSE) | 1.3.0 | [link](https://chowdsp.com/products.html#matrix) |
+| QDelay | tiagolr | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/tiagolr/qdelay/blob/master/LICENSE) | 1.1.2 | [link](https://github.com/tiagolr/qdelay) |
+| Sirial | tiagolr | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/tiagolr/sirial/blob/master/LICENSE) | 1.1.1 | [link](https://github.com/tiagolr/sirial) |
+| TIME-12 | tiagolr | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/tiagolr/time12/blob/master/LICENSE) | 1.2.3 | [link](https://github.com/tiagolr/time12) |
 | Panoramatone | PilCAki | No | Yes | Assisted | VST3 | — | 0.2.0 | [link](https://pilcaki.github.io/sunbunny/) |
 | Tentacles | PilCAki | No | Yes | Assisted | VST3 | — | — | [link](https://pilcaki.github.io/sunbunny/plugins/tentacles/) |
 | Aelapse | smiarx | Yes | Yes | Direct | VST3, LV2 | [GPL-3.0](https://github.com/smiarx/aelapse/blob/develop/LICENSE) | 1.0.1 | [link](https://github.com/smiarx/aelapse/) |
@@ -197,6 +213,7 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | Vintage Delay | PAA Audio | No | No | Assisted | VST3 | — | — | [link](https://paa-audio.de/plugins/vintage-delay) |
 | Aether | Dougal-s | Yes | Yes | Direct | LV2 | [MIT](https://github.com/Dougal-s/Aether/blob/master/LICENSE.md) | 1.2.1 | [link](https://github.com/Dougal-s/Aether) |
 | CloudReverb | xunil-cloud | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/xunil-cloud/CloudReverb/blob/master/LICENSE) | 0.5 | [link](https://github.com/xunil-cloud/CloudReverb) |
+| REEV-R | tiagolr | Yes | Yes | Direct | LV2, VST3 | [GPL-3.0](https://github.com/tiagolr/reevr/blob/master/LICENSE) | 1.4.0 | [link](https://github.com/tiagolr/reevr) |
 
 ### Creative & Utility
 
@@ -234,6 +251,10 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | K-Meter | mzuther | Yes | Yes | Direct | VST2 | [GPL-3.0](https://github.com/mzuther/K-Meter/blob/master/LICENSE) | 2.8.2 | [link](https://github.com/mzuther/K-Meter) |
 | StompTuner | brummer10 | Yes | Yes | Direct | CLAP, LV2, VST3 | [GPL-3.0-or-later](https://github.com/brummer10/StompTuner/blob/master/LICENSE) | 0.5 | [link](https://github.com/brummer10/StompTuner) |
 | solidArp | SolidFuel | Yes | Yes | Direct | VST3 | [GPL-3.0](https://github.com/SolidFuel/Arp/blob/master/LICENSE) | 0.3.0 | [link](https://github.com/SolidFuel/Arp) |
+| Resonarium Effect | Gabriel Soule | Yes | Yes | Direct | VST3 | [GPL-3.0](https://github.com/gabrielsoule/resonarium/blob/main/LICENSE) | 0.0.11 | [link](https://ccrma.stanford.edu/~gns/) |
+| solidUtility | SolidFuel | Yes | Yes | Direct | VST3 | [GPL-3.0](https://github.com/SolidFuel/Utility/blob/main/LICENSE) | 1.0.0 | [link](https://github.com/SolidFuel/Utility) |
+
+## Utilities
 
 ### Creative & Desktop
 
@@ -253,4 +274,4 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | RTCQS | rtcqs | Yes | Yes | Direct | — | [MIT](https://spdx.github.io/spdx-spec/v3.0.1/annexes/spdx-license-expressions/) | — | [link](https://pypi.org/project/rtcqs/) |
 
 ---
-_Total: 175 packages._
+_Total: 194 packages._

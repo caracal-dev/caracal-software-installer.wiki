@@ -130,6 +130,7 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | NeAmpMod The Tweed | danielwray | Yes | Yes | Direct | CLAP | [GPL-3.0](https://github.com/danielwray/neampmod-the-tweed/blob/main/LICENSE) | 2.0.1 | [link](https://github.com/danielwray/neampmod-the-tweed/) |
 | Chow Centaur | Chowdhury DSP | Yes | Yes | Direct | VST3, LV2 | [BSD](https://github.com/jatinchowdhury18/KlonCentaur/blob/master/LICENSE) | 1.4.0 | [link](https://github.com/jatinchowdhury18/KlonCentaur) |
 | Ratatouille | brummer10 | Yes | Yes | Direct | LV2 | [BSD](https://github.com/brummer10/Ratatouille.lv2/blob/main/LICENSE) | 0.9.11 | [link](https://github.com/brummer10/Ratatouille.lv2) |
+| Tone3000 | Tone3000 | Yes | Yes | Direct | CLAP, VST3, LV2 | [MIT](https://github.com/tone-3000/tone3000-plugin/blob/main/LICENSE) | 0.0.2 | [link](https://www.tone3000.com/plugin) |
 | Guitarix | brummer10 | Yes | Yes | Direct | LV2 | [GPL-2.0+](https://github.com/brummer10/guitarix/blob/trunk/COPYING) | 0.47.0 | [link](https://guitarix.org/) |
 | NeuralRack | brummer10 | Yes | Yes | Direct | CLAP | [BSD-3-Clause](https://github.com/brummer10/NeuralRack/blob/main/LICENSE) | 0.3.3 | [link](https://github.com/brummer10/NeuralRack) |
 | The Victor | danielwray | Yes | Yes | Direct | CLAP | [GPL-3.0](https://github.com/danielwray/neampmod-the-victor/blob/main/LICENSE) | 2.2.0 | [link](https://github.com/danielwray/neampmod-the-victor) |
@@ -274,4 +275,4 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | RTCQS | rtcqs | Yes | Yes | Direct | — | [MIT](https://spdx.github.io/spdx-spec/v3.0.1/annexes/spdx-license-expressions/) | — | [link](https://pypi.org/project/rtcqs/) |
 
 ---
-_Total: 194 packages._
+_Total: 195 packages._

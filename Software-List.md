@@ -27,6 +27,7 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 
 | Name | Vendor | Open Source | Free Version | Install Mode | Formats | License | Version | Site |
 |------|--------|-------------|--------------|--------------|---------|---------|---------|------|
+| Audacity | Audacity | Yes | Yes | Direct | — | [https://github.com/audacity/audacity/blob/master/LICENSE.txt](true) | 4.0.1 | [link](DAW) |
 | Helio | Helio | Yes | Yes | Direct | — | — | 3.17 | [link](https://helio.fm/) |
 | Shoopdaloop | Sander Vocke | Yes | Yes | Direct | — | — | 0.2.0 | [link](https://github.com/SanderVocke/shoopdaloop) |
 | Stargate | Stargate | Yes | Yes | Direct | — | — | 24.02.2 | [link](https://github.com/stargatedaw/stargate) |
@@ -648,4 +649,4 @@ Generated list of every package shipped in Caracal Software Installer's catalog.
 | RTCQS | rtcqs | Yes | Yes | Direct | — | [MIT](https://spdx.github.io/spdx-spec/v3.0.1/annexes/spdx-license-expressions/) | — | [link](https://pypi.org/project/rtcqs/) |
 
 ---
-_Total: 568 packages._
+_Total: 569 packages._
